@@ -5,14 +5,14 @@ To see more see the [Examples](https://github.com/GQDeltex/FSG-DataProtocol/Exam
 ## Sender Quickstart:
      import FSGDP
      
-     Sender = FSGDP.sender() # standart pins and timing
+     Sender = FSGDP.Sender() # standart pins and timing
      Sender.send("Hello World!")
-     Sender.close_connection()
+     FSGDP.close_connection()
      
 ## Receiver Quickstart:
      import FSGDP
      
-     Recv = FSGDP.receiver() # again, standart pins and timing
+     Recv = FSGDP.Receiver() # again, standart pins and timing
      Recv.receive() # Receive until EOL / '\n' is received
-     Recv.make_HR() # Print to the Console
-     Recv.close_connection()
+     Recv.make_hr() # Print to the Console
+     FSGDP.close_connection()
