@@ -1,6 +1,6 @@
 #Quickstart:
 
-To see more see the [Examples](https://github.com/GQDeltex/FSG-DataProtocol/Examples/) section.
+To see more see the [Examples](https://github.com/GQDeltex/FSG-DataProtocol/tree/master/Examples) section.
 
 ## Sender Quickstart:
      import FSGDP
