@@ -7,5 +7,5 @@ Good Luck!
 # Contents:
 * [Quickstart](https://github.com/GQDeltex/FSG-DataProtocol/wiki/Quickstart/)
 * [Examples](https://github.com/GQDeltex/FSG-DataProtocol/tree/master/Examples)
-* [Mechanical-Setup](https://github.com/GQDeltex/FSG-DataProtocol/wiki/Mechanical-Setup/)
+* [Hardware Setup](https://github.com/GQDeltex/FSG-DataProtocol/wiki/Hardware-Setup/)
 * [Class-Overview](https://github.com/GQDeltex/FSG-DataProtocol/wiki/Class-Overview/)
