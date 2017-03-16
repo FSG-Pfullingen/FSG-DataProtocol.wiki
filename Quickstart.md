@@ -1,4 +1,4 @@
-#Quickstart:
+Install the module just run the setup.py as admin/sudo.
 
 To see more take a look at the [Examples](https://github.com/GQDeltex/FSG-DataProtocol/tree/master/Examples) section.
 
