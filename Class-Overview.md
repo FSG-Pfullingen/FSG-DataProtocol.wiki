@@ -4,16 +4,16 @@
    Initializes the Sender (configuring the GPIO-Ports)
  * send_data(data, duration)   
    Sends one bit (High / Low)
- * send(eingabe='')    
+ * send(eingabe='', adress='')    
    Sends given string or prompt user input when no string is given
- * send_file(file_location)   
+ * send_file(file_location, adress)   
    Sends a the file at 'file_location'
 * class receiver (object)
  * __init__(data_pin=16, clock_pin=18)   
    Initializes the Receiver (configuring the GPIO-Ports) and resets the receive buffer
- * receive(end_with_EOL=True)    
-   Receives the data from the Connection, either until a newline character ('\n') or until you press Ctrl^C to stop it
- * make_hr()    
+ * receive()    
+   Receives the data from the Connection, either until a stop character (255) is received or until you press Ctrl^C to stop it
+ * make_hr(input_list=self.daten)    
    Prints the Received Data as ASCII-Text to the console
  * write_to_file(target_file)    
    Writes the Received Data to a file at 'target_file'
